@@ -1,0 +1,158 @@
+:root {
+  --bg: #0b0f1a;
+  --panel: #141a2a;
+  --panel-2: #1b2234;
+  --line: #273149;
+  --text: #e8ecf6;
+  --muted: #94a3b8;
+  --accent: #3b82f6;
+  --accent-2: #f59e0b;
+  --good: #10b981;
+  --bad: #ef4444;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: radial-gradient(1200px 600px at 20% -10%, #17203a 0%, var(--bg) 55%);
+  color: var(--text);
+  font: 15px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+}
+
+h1 { font-size: 20px; margin: 0; }
+h2 { font-size: 17px; margin: 0 0 6px; }
+h3 { font-size: 15px; margin: 0 0 10px; }
+.muted { color: var(--muted); font-size: 13px; margin: 4px 0; }
+
+/* ------------------------------------------------------------------ naglowek */
+.topbar {
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  padding: 18px 28px; border-bottom: 1px solid var(--line); background: rgba(10, 14, 24, 0.7);
+  position: sticky; top: 0; z-index: 10; backdrop-filter: blur(8px);
+}
+.brand { display: flex; align-items: center; gap: 14px; }
+.dot {
+  width: 12px; height: 34px; border-radius: 6px;
+  background: linear-gradient(180deg, var(--accent), var(--accent-2));
+}
+.model-meta { font-size: 12px; color: var(--muted); text-align: right; line-height: 1.7; }
+
+/* ---------------------------------------------------------------------- tabs */
+.tabs { display: flex; gap: 6px; padding: 14px 28px 0; flex-wrap: wrap; }
+.tab {
+  background: transparent; color: var(--muted); border: 1px solid transparent;
+  padding: 9px 16px; border-radius: 10px 10px 0 0; cursor: pointer; font-size: 14px;
+}
+.tab:hover { color: var(--text); }
+.tab.active { background: var(--panel); color: var(--text); border-color: var(--line); border-bottom-color: var(--panel); }
+
+main { padding: 18px 28px 40px; display: block; }
+.view { display: none; }
+.view.active { display: block; }
+
+.panel {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px; margin-bottom: 18px;
+}
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 18px; }
+
+/* ----------------------------------------------------------------- kontrolki */
+.controls { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; }
+.controls label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--muted); }
+.slider-label { min-width: 290px; flex: 1; }
+.count-label input { width: 80px; }
+
+select, input[type="number"] {
+  background: var(--panel-2); color: var(--text); border: 1px solid var(--line);
+  border-radius: 9px; padding: 9px 11px; font-size: 14px; min-width: 150px;
+}
+input[type="range"] { accent-color: var(--accent); width: 100%; }
+
+.segmented { display: flex; background: var(--panel-2); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.segmented button {
+  background: transparent; border: 0; color: var(--muted); padding: 9px 15px; cursor: pointer; font-size: 14px;
+}
+.segmented button.active { background: var(--accent); color: #fff; }
+
+button.primary {
+  background: var(--accent); color: #fff; border: 0; border-radius: 10px;
+  padding: 10px 18px; font-size: 14px; cursor: pointer;
+}
+button.primary:disabled { background: #334155; color: #64748b; cursor: not-allowed; }
+button.ghost {
+  background: transparent; color: var(--muted); border: 1px solid var(--line);
+  border-radius: 10px; padding: 10px 16px; cursor: pointer;
+}
+
+.badge {
+  background: var(--panel-2); border: 1px solid var(--line); border-radius: 999px;
+  padding: 6px 14px; font-size: 13px; color: var(--accent-2);
+}
+
+/* ------------------------------------------------------------------ mieszanka */
+.mix { display: flex; gap: 10px; flex-wrap: wrap; margin: 2px 0 14px; }
+.mix span {
+  font-size: 12px; color: var(--muted); background: var(--panel);
+  border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px;
+}
+
+/* ---------------------------------------------------------------------- karty */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.card {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 15px; display: flex; flex-direction: column; gap: 9px;
+}
+.card .rank { font-size: 12px; color: var(--muted); }
+.card .title { font-weight: 600; font-size: 15px; }
+.card .genres { font-size: 12px; color: var(--accent-2); }
+.card .why { font-size: 12px; color: var(--muted); font-style: italic; }
+
+.bars { display: flex; flex-direction: column; gap: 5px; }
+.bar { display: grid; grid-template-columns: 74px 1fr 42px; gap: 8px; align-items: center; font-size: 11px; color: var(--muted); }
+.bar .track { background: var(--panel-2); border-radius: 6px; height: 7px; overflow: hidden; }
+.bar .fill { height: 100%; border-radius: 6px; }
+.fill.content { background: var(--accent); }
+.fill.cf { background: var(--accent-2); }
+.fill.popularity { background: var(--good); }
+
+.vote { display: flex; gap: 8px; margin-top: auto; }
+.vote button {
+  flex: 1; background: var(--panel-2); border: 1px solid var(--line); color: var(--muted);
+  border-radius: 9px; padding: 7px; cursor: pointer; font-size: 13px;
+}
+.vote button:hover { color: var(--text); }
+.vote button.up.done { border-color: var(--good); color: var(--good); }
+.vote button.down.done { border-color: var(--bad); color: var(--bad); }
+
+/* ------------------------------------------------------------------- picker */
+.picker { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; max-height: 320px; overflow-y: auto; margin: 12px 0; padding-right: 6px; }
+.pick {
+  background: var(--panel-2); border: 1px solid var(--line); border-radius: 10px;
+  padding: 9px 11px; cursor: pointer; font-size: 13px; text-align: left; color: var(--text);
+}
+.pick small { display: block; color: var(--muted); font-size: 11px; }
+.pick.selected { border-color: var(--accent); background: #1d2b4d; }
+.cold-actions { display: flex; gap: 12px; align-items: center; }
+
+/* ------------------------------------------------------------------ metryki */
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 12px; }
+.kpi { background: var(--panel-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+.kpi .value { font-size: 23px; font-weight: 600; }
+.kpi .label { font-size: 12px; color: var(--muted); }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 500; }
+tr.full td { background: rgba(59, 130, 246, 0.12); font-weight: 600; }
+td.pos { color: var(--good); }
+td.neg { color: var(--bad); }
+
+.chart-box { position: relative; height: 280px; }
+.ab-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-bottom: 14px; }
+
+footer { padding: 18px 28px 30px; border-top: 1px solid var(--line); }
+.empty { color: var(--muted); font-size: 13px; padding: 10px 0; }

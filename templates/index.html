@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ISI-09 - hybrydowy rekomender filmow</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="dot"></span>
+    <div>
+      <h1>ISI-09 - hybrydowy rekomender filmow</h1>
+      <p class="muted">content-based (TF-IDF) + collaborative filtering + popularnosc, z ablacja</p>
+    </div>
+  </div>
+  <div class="model-meta" id="model-meta"></div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button class="tab active" data-view="recs">Rekomendacje</button>
+  <button class="tab" data-view="cold">Cold start</button>
+  <button class="tab" data-view="ab">Test A/B</button>
+  <button class="tab" data-view="metrics">Metryki i ablacja</button>
+</nav>
+
+<main>
+  <!-- ----------------------------------------------------------- rekomendacje -->
+  <section class="view active" id="view-recs">
+    <div class="panel controls">
+      <label>
+        <span>Uzytkownik</span>
+        <select id="user-select"></select>
+      </label>
+
+      <label>
+        <span>Silnik</span>
+        <div class="segmented" id="engine-switch">
+          <button class="active" data-engine="hybrid">Hybryda</button>
+          <button data-engine="content">Content</button>
+          <button data-engine="cf">CF</button>
+          <button data-engine="popularity">Popularnosc</button>
+        </div>
+      </label>
+
+      <label class="slider-label">
+        <span>Waga hybrydy: <b id="weight-value">0.20</b> CF / <b id="weight-rest">0.80</b> content</span>
+        <input type="range" id="weight" min="0" max="1" step="0.05" value="0.2">
+      </label>
+
+      <label class="count-label">
+        <span>Ile pozycji</span>
+        <input type="number" id="count" min="1" max="20" value="5">
+      </label>
+    </div>
+
+    <div class="mix" id="mix"></div>
+    <div class="cards" id="recs"></div>
+  </section>
+
+  <!-- -------------------------------------------------------------- cold start -->
+  <section class="view" id="view-cold">
+    <div class="panel">
+      <h2>Nowy uzytkownik</h2>
+      <p class="muted">Wskaz co najmniej 3 filmy, ktore lubisz. System od razu zbuduje profil
+        (TF-IDF z opisow) i poszuka sasiadow o podobnym guscie - bez zadnej historii ocen.</p>
+      <div class="picker" id="movie-picker"></div>
+      <div class="cold-actions">
+        <span id="picked-count" class="muted">wybrano 0 z 3</span>
+        <button class="primary" id="cold-go" disabled>Pokaz rekomendacje</button>
+        <button class="ghost" id="cold-reset">Wyczysc</button>
+      </div>
+    </div>
+    <div class="cards" id="cold-recs"></div>
+  </section>
+
+  <!-- ------------------------------------------------------------------ test A/B -->
+  <section class="view" id="view-ab">
+    <div class="panel">
+      <h2>Test A/B: hybryda kontra sam CF</h2>
+      <p class="muted">Uzytkownik jest na stale przypisany do wariantu (A - hybryda, B - sam collaborative
+        filtering). Oceniaj pozycje przyciskami lubie / nie lubie - wyniki zliczamy osobno dla kazdego wariantu.</p>
+      <div class="controls">
+        <label>
+          <span>Uzytkownik</span>
+          <select id="ab-user"></select>
+        </label>
+        <button class="primary" id="ab-go">Losuj rekomendacje</button>
+        <span class="badge" id="ab-variant"></span>
+      </div>
+    </div>
+    <div class="cards" id="ab-recs"></div>
+    <div class="panel">
+      <h3>Wyniki testu</h3>
+      <div class="ab-summary" id="ab-summary"></div>
+      <div class="chart-box"><canvas id="ab-chart"></canvas></div>
+    </div>
+  </section>
+
+  <!-- --------------------------------------------------------- metryki i ablacja -->
+  <section class="view" id="view-metrics">
+    <div class="panel">
+      <h2>Ewaluacja offline</h2>
+      <p class="muted" id="split-info"></p>
+      <div class="kpis" id="kpis"></div>
+    </div>
+
+    <div class="panel">
+      <h3>Tabela ablacji</h3>
+      <p class="muted">Kazdy wiersz to ta sama hybryda z wylaczonym jednym skladnikiem.
+        Kolumna delta pokazuje zmiane precision@5 wzgledem pelnej hybrydy.</p>
+      <div class="table-wrap">
+        <table id="ablation-table">
+          <thead>
+            <tr><th>Wariant</th><th>precision@5</th><th>recall@5</th><th>nDCG@5</th><th>delta</th><th>pokrycie</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <h3>precision@5 a waga hybrydy</h3>
+        <div class="chart-box"><canvas id="weight-chart"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3>precision@5 a liczba sasiadow k</h3>
+        <div class="chart-box"><canvas id="k-chart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>Cold start</h3>
+      <div class="chart-box"><canvas id="cold-chart"></canvas></div>
+      <p class="muted" id="cold-note"></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="muted">Projekt ISI-09, grupa 3 - Damian Kania, Kamil Krawczyk, Patryk Dlugosz</span>
+</footer>
+</body>
+</html>
