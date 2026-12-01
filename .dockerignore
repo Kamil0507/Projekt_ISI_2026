@@ -8,4 +8,3 @@ models/
 reports/
 var/
 *.db
-.claude/

@@ -8,6 +8,5 @@ models/
 reports/
 *.db
 var/
-.claude/
 *.db-wal
 *.db-shm
