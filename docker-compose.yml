@@ -1,0 +1,45 @@
+# Trzy kontenery: train buduje artefakty, eval liczy metryki i raport,
+# web serwuje API i frontend na http://localhost:8000
+#
+#   docker compose up --build        # trening -> ewaluacja -> serwer
+#   docker compose run --rm eval     # sama ewaluacja i raport
+services:
+  train:
+    build: .
+    image: isi09/recommender
+    command: python train.py
+    volumes:
+      - ./data:/app/data:ro
+      - ./models:/app/models
+
+  eval:
+    build: .
+    image: isi09/recommender
+    command: sh -c "python eval.py && python report.py"
+    volumes:
+      - ./data:/app/data:ro
+      - ./models:/app/models
+      - ./reports:/app/reports
+    depends_on:
+      train:
+        condition: service_completed_successfully
+
+  web:
+    build: .
+    image: isi09/recommender
+    command: python app.py
+    environment:
+      ISI_DB: /app/var/feedback.db
+      PORT: 8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data:ro
+      - ./models:/app/models
+      - ./reports:/app/reports
+      - ./var:/app/var
+    depends_on:
+      train:
+        condition: service_completed_successfully
+      eval:
+        condition: service_completed_successfully
