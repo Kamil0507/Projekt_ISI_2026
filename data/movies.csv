@@ -1,0 +1,101 @@
+movieId,title,year,genres,overview
+1,Incepcja,2010,Sci-Fi|Thriller|Akcja,"Zlodziej wlamuje sie do snow i musi zaszczepic obca mysl w umysle biznesmena, ryzykujac utrate kontaktu z rzeczywistoscia."
+2,Matrix,1999,Sci-Fi|Akcja,"Haker odkrywa, ze swiat jest symulacja maszyn i przystepuje do podziemnego ruchu oporu walczacego o wolnosc ludzi."
+3,Interstellar,2014,Sci-Fi|Dramat|Przygodowy,"Pilot opuszcza umierajaca Ziemie i leci przez tunel czasoprzestrzenny, szukajac nowej planety dla ludzkosci."
+4,Blade Runner 2049,2017,Sci-Fi|Dramat|Thriller,"Lowca androidow odkrywa tajemnice narodzin replikanta, ktora moze zburzyc porzadek przyszlego miasta."
+5,Ex Machina,2014,Sci-Fi|Thriller|Dramat,"Programista testuje swiadomosc androida i stopniowo przestaje rozumiec, kto prowadzi ten eksperyment."
+6,Arrival,2016,Sci-Fi|Dramat,"Lingwistka probuje porozumiec sie z przybyszami z kosmosu i poznaje jezyk, ktory zmienia jej poczucie czasu."
+7,Marsjanin,2015,Sci-Fi|Przygodowy|Dramat,"Botanik zostaje sam na Marsie i uprawia ziemniaki, walczac o przetrwanie do przybycia ratunkowej misji."
+8,Gravitacja,2013,Sci-Fi|Thriller|Dramat,Astronautka traci statek po kolizji ze szczatkami na orbicie i samotnie szuka drogi powrotnej na Ziemie.
+9,Dune,2021,Sci-Fi|Przygodowy|Dramat,"Mlody ksiaze trafia na pustynna planete przyprawy, gdzie musi przejac dziedzictwo rodu i poznac proroctwo."
+10,Terminator 2,1991,Sci-Fi|Akcja|Thriller,"Cybernetyczny zabojca chroni chlopca przed doskonalszym modelem przyslanym z przyszlosci, by zabic przywodce oporu."
+11,Obcy,1979,Sci-Fi|Horror|Thriller,"Zaloga frachtowca kosmicznego przyjmuje na poklad obca forme zycia, ktora zaczyna polowac na ludzi w ciasnych korytarzach."
+12,Lowca Androidow,1982,Sci-Fi|Dramat|Kryminal,Policjant tropi zbuntowane androidy w deszczowym miescie i zaczyna watpic we wlasna tozsamosc.
+13,Dwunastu Malp,1995,Sci-Fi|Thriller|Dramat,"Wiezien z przyszlosci wraca do przeszlosci, by odnalezc zrodlo wirusa, ktory zdziesiatkowal ludzkosc."
+14,Looper,2012,Sci-Fi|Akcja|Thriller,"Platny zabojca likwiduje ofiary przysylane z przyszlosci, az na polu staje jego wlasna starsza wersja."
+15,Her,2013,Sci-Fi|Romans|Dramat,Samotny pisarz zakochuje sie w systemie operacyjnym i odkrywa granice bliskosci z sztuczna inteligencja.
+16,Mad Max Na Drodze Gniewu,2015,Akcja|Sci-Fi|Przygodowy,Na pustynnej pustaci kierowca i zbuntowana dowodczyni uciekaja przed armia tyrana w szalonym poscigu cysterna.
+17,Mroczny Rycerz,2008,Akcja|Kryminal|Dramat,"Maskowany obronca miasta staje do pojedynku z anarchistycznym przestepca, ktory chce udowodnic, ze kazdy ma swoja cene."
+18,Szklana Pulapka,1988,Akcja|Thriller,Policjant zostaje uwieziony w wiezowcu opanowanym przez terrorystow i sam prowadzi walke o zakladnikow.
+19,John Wick,2014,Akcja|Thriller|Kryminal,"Emerytowany zabojca wraca do swiata platnych morderstw, by pomscic strate, ktora odebrala mu spokoj."
+20,Gladiator,2000,Akcja|Dramat|Przygodowy,Zdradzony rzymski general zostaje niewolnikiem i jako gladiator walczy na arenie o zemste na cesarzu.
+21,Skyfall,2012,Akcja|Thriller|Przygodowy,"Agent wywiadu wraca po upadku, by obronic swoja szefowa przed bylym agentem zadnym zemsty."
+22,Mission Impossible Fallout,2018,Akcja|Thriller|Przygodowy,"Zespol agentow sciga zaginione ladunki plutonu, skacze nad dachami i rozbraja bombe w ostatniej sekundzie."
+23,Szeregowiec Ryan,1998,Wojenny|Dramat|Akcja,"Oddzial wyrusza przez zniszczona Normandie, by odnalezc jednego spadochroniarza i odeslac go do domu."
+24,Dunkierka,2017,Wojenny|Dramat|Thriller,"Zolnierze czekaja na plazy na ewakuacje, podczas gdy cywilne lodzie i piloci walcza o czas i paliwo."
+25,1917,2019,Wojenny|Dramat|Akcja,"Dwaj kaprale przemierzaja ziemie niczyja, by dostarczyc rozkaz, ktory moze uratowac tysiac zolnierzy."
+26,Czas Apokalipsy,1979,Wojenny|Dramat,"Kapitan plynie rzeka w glab dzungli, by odnalezc oficera, ktory stworzyl wlasne krolestwo poza wojna."
+27,Fury,2014,Wojenny|Dramat|Akcja,"Zaloga czolgu rusza na ostatnia misje w glebi Niemiec, uczac mlodego rekruta brutalnych regul frontu."
+28,Pianista,2002,Dramat|Wojenny|Biograficzny,"Pianista ukrywa sie w zniszczonej Warszawie i przetrwa okupacje, trzymajac sie muzyki i ludzkiej pomocy."
+29,Lista Schindlera,1993,Dramat|Wojenny|Biograficzny,"Niemiecki przemyslowiec ratuje zydowskich pracownikow swojej fabryki przed zaglada, ryzykujac cala fortune."
+30,Skazani Na Shawshank,1994,Dramat|Kryminal,Bankier skazany za morderstwo buduje w wiezieniu przyjazn i cierpliwie planuje odzyskanie wolnosci.
+31,Forrest Gump,1994,Dramat|Romans|Komedia,"Prostoduszny mezczyzna przechodzi przez dekady amerykanskiej historii, nie przestajac czekac na ukochana."
+32,Zielona Mila,1999,Dramat|Fantasy|Kryminal,"Straznik w celi smierci spotyka olbrzyma o darze uzdrawiania i musi wykonac wyrok, w ktory nie wierzy."
+33,Ojciec Chrzestny,1972,Kryminal|Dramat,Najmlodszy syn mafijnej rodziny wchodzi w interesy ojca i stopniowo staje sie bezwzglednym bossem.
+34,Chlopcy Z Ferajny,1990,Kryminal|Dramat|Biograficzny,"Mlody gangster wspina sie po szczeblach mafii, az narkotyki i podsluchy rozsadzaja jego swiat od wewnatrz."
+35,Pulp Fiction,1994,Kryminal|Dramat|Komedia,"Splatane historie platnych zabojcow, boksera i pary rabusiow spotykaja sie wokol walizki i przypadku."
+36,Siedem,1995,Kryminal|Thriller|Dramat,Dwaj detektywi tropia mordercę inscenizujacego siedem grzechow glownych w zdeszczowanym miescie.
+37,Milczenie Owiec,1991,Thriller|Kryminal|Horror,"Agentka FBI prosi uwiezionego kanibala o pomoc w zlapaniu seryjnego mordercy, ktory porywa kobiety."
+38,Zniknela,2014,Thriller|Kryminal|Dramat,"Po zaginieciu zony maz staje sie glownym podejrzanym, a media odkrywaja kolejne warstwy klamstwa."
+39,Prisoners,2013,Thriller|Kryminal|Dramat,"Ojciec porwanej dziewczynki bierze sprawy w swoje rece, podczas gdy detektyw rozwiklywuje labirynt tropow."
+40,Nietykalni,2011,Dramat|Komedia|Biograficzny,Sparalizowany arystokrata zatrudnia opiekuna z przedmiescia i obaj odzyskuja smak zycia.
+41,Whiplash,2014,Dramat|Muzyczny,"Mlody perkusista trafia pod opieke despotycznego dyrygenta, ktory pcha go na granice obsesji."
+42,La La Land,2016,Muzyczny|Romans|Dramat,"Pianista jazzowy i aspirujaca aktorka zakochuja sie w sobie i w marzeniach, ktore ich rozdzielaja."
+43,Bohemian Rhapsody,2018,Muzyczny|Biograficzny|Dramat,"Historia wokalisty zespolu rockowego, ktory buduje slawe i wraca do przyjaciol przed wielkim koncertem."
+44,Rocketman,2019,Muzyczny|Biograficzny|Dramat,Piosenkarz wspomina droge od lekcji fortepianu do wielkich scen i walki z uzaleznieniem.
+45,Chicago,2002,Muzyczny|Komedia|Kryminal,Dwie morderczynie walcza o uwage prasy i przychylnosc lawy przysieglych w rytmie wodewilu.
+46,Kac Vegas,2009,Komedia,"Czterech przyjaciol budzi sie po wieczorze panskim i nie pamieta, gdzie zgubili pana mlodego."
+47,Supersamiec,2007,Komedia,Dwoch licealistow probuje kupic alkohol na impreze i przezywa najdluzsza noc swojego zycia.
+48,Jas Fasola Nadciaga,1997,Komedia|Przygodowy,Niezdarny pracownik muzeum wyjezdza do Ameryki i zamienia powazna wystawe w pasmo katastrof.
+49,Dzien Swira,2002,Komedia|Dramat,Sfrustrowany polonista komentuje absurdy codziennosci i probuje przezyc kolejny dzien bez wybuchu.
+50,Chlopaki Nie Placza,2000,Komedia|Kryminal,Dwoch przyjaciol wplata sie w gangsterska intryge i probuje wyjsc z niej calo w serii nieporozumien.
+51,Poranek Kojota,2001,Komedia|Kryminal,Grupa warszawskich cwaniakow probuje zdobyc pieniadze i wplata sie w kolejne absurdalne klopoty.
+52,Skazany Na Bluesa,2005,Muzyczny|Biograficzny|Dramat,"Historia buntowniczego wokalisty bluesowego, ktory placi za slawe zdrowiem i relacjami."
+53,Grinch,2000,Komedia|Fantasy|Przygodowy,Zgorzknialy stwor kradnie swieta calemu miasteczku i niespodziewanie odnajduje w sobie cieplo.
+54,Shrek,2001,Animacja|Komedia|Przygodowy,"Zielony ogr rusza po ksiezniczke, by odzyskac spokoj na bagnie, i zyskuje gadatliwego osla za przyjaciela."
+55,Toy Story,1995,Animacja|Przygodowy|Komedia,"Zabawki rywalizuja o uwage chlopca i musza wspolpracowac, by wrocic do domu przed przeprowadzka."
+56,W Glowie Sie Nie Miesci,2015,Animacja|Dramat|Komedia,"Emocje malej dziewczynki zarzadzaja jej umyslem i ucza sie, ze smutek tez jest potrzebny."
+57,Coco,2017,Animacja|Przygodowy|Muzyczny,"Chlopiec trafia do krainy zmarlych i szuka przodka muzyka, by rodzina pozwolila mu grac."
+58,Krol Lew,1994,Animacja|Dramat|Przygodowy,"Mlody lew ucieka po smierci ojca i wraca jako dorosly, by odzyskac tron i swoje stado."
+59,Wall-E,2008,Animacja|Sci-Fi|Romans,"Samotny robot porzadkuje opuszczona Ziemie i rusza w kosmos za sonda, w ktorej sie zakochal."
+60,Odlot,2009,Animacja|Przygodowy|Dramat,Starszy pan przywiazuje balony do domu i leci do Ameryki Poludniowej z malym harcerzem na pokladzie.
+61,Spirited Away,2001,Animacja|Fantasy|Przygodowy,Dziewczynka trafia do lazni duchow i musi odpracowac wolnosc rodzicow zamienionych w swinie.
+62,Twoje Imie,2016,Animacja|Romans|Fantasy,Dwoje nastolatkow zamienia sie cialami we snie i probuje odnalezc sie przed nadejsciem katastrofy.
+63,Spider-Man Uniwersum,2018,Animacja|Akcja|Przygodowy,"Nastolatek zdobywa moce i spotyka bohaterow z innych wymiarow, by zamknac niebezpieczny zderzacz."
+64,Dom Na Sprzedaz,2012,Horror|Thriller,"Rodzina wprowadza sie do taniego domu, w ktorym nocami dzieje sie cos, czego nie tlumaczy architektura."
+65,Lsnienie,1980,Horror|Thriller|Dramat,Pisarz pilnuje zimowego hotelu i pod wplywem miejsca zaczyna polowac na wlasna rodzine.
+66,Obecnosc,2013,Horror|Thriller,Badacze zjawisk paranormalnych pomagaja rodzinie dreczonej przez obecnosc w starym wiejskim domu.
+67,To,2017,Horror|Thriller|Dramat,"Grupa dzieci staje do walki z istota, ktora co kilkadziesiat lat zywi sie lekiem ich miasteczka."
+68,Uciekaj,2017,Horror|Thriller|Sci-Fi,Mlody mezczyzna odwiedza rodzine dziewczyny i odkrywa makabryczny plan ukryty za uprzejmoscia.
+69,Ciche Miejsce,2018,Horror|Sci-Fi|Dramat,"Rodzina zyje w absolutnej ciszy, bo kazdy dzwiek przyciaga slepe stworzenia polujace sluchem."
+70,Nosferatu,1922,Horror|Dramat,"Badacz legend sciaga na siebie uwage wampira, ktory od wiekow krazy miedzy portowymi miastami."
+71,Dziennik Bridget Jones,2001,Romans|Komedia,Trzydziestolatka prowadzi dziennik postanowien i gubi sie miedzy szefem a nieznoszacym jej prawnikiem.
+72,Przed Wschodem Slonca,1995,Romans|Dramat,"Dwoje nieznajomych wysiada z pociagu w Wiedniu i spaceruje cala noc, rozmawiajac o miloscie i czasie."
+73,Titanic,1997,Romans|Dramat|Przygodowy,"Mlodzi kochankowie z roznych klas spotykaja sie na pokladzie statku, ktory zderza sie z gora lodowa."
+74,Jak Zostac Krolem,2010,Dramat|Biograficzny,"Jakajacy sie krol pracuje z nieortodoksyjnym logopeda, by wyglosic mowe do narodu w przededniu wojny."
+75,Social Network,2010,Dramat|Biograficzny,"Student zaklada serwis spolecznosciowy i w sadzie traci przyjaciol, ktorzy pomogli mu go zbudowac."
+76,Steve Jobs,2015,Dramat|Biograficzny,"Trzy premiery produktow pokazuja czlowieka, ktory buduje firme i rozlicza sie z wlasna corka."
+77,Moneyball,2011,Dramat|Biograficzny|Sportowy,Menadzer klubu baseballowego uklada sklad na podstawie statystyk i wbrew calemu srodowisku.
+78,Rush,2013,Dramat|Biograficzny|Sportowy,"Dwoch kierowcow formuly rywalizuje o mistrzostwo, placac za szybkosc zdrowiem i strachem."
+79,Rocky,1976,Dramat|Sportowy,"Bokser z przedmiescia dostaje szanse walki o tytul i trenuje, by wytrzymac pietnascie rund."
+80,Dziewczyna Z Sasiedztwa,2004,Romans|Komedia|Dramat,"Licealista zakochuje sie w nowej sasiadce i odkrywa, ze jej przeszlosc komplikuje jego plany."
+81,Wladca Pierscieni Druzyna Pierscienia,2001,Fantasy|Przygodowy|Akcja,"Hobbit wyrusza z druzyna, by zniszczyc pierscien w ogniu gory i uratowac swoj swiat przed cieniem."
+82,Harry Potter I Kamien Filozoficzny,2001,Fantasy|Przygodowy,"Chlopiec dowiaduje sie, ze jest czarodziejem i trafia do szkoly magii, gdzie czeka tajemniczy kamien."
+83,Labirynt Fauna,2006,Fantasy|Dramat|Wojenny,"Dziewczynka w faszystowskiej Hiszpanii ucieka do labiryntu fauna, ktory stawia jej trzy zadania."
+84,Krolestwo Niebieskie,2005,Fantasy|Akcja|Wojenny,"Kowal zostaje rycerzem i broni miasta przed oblezeniem, szukajac sensu w zderzeniu wiar."
+85,Piraci Z Karaibow,2003,Przygodowy|Fantasy|Komedia,"Przebiegly pirat i kowal ruszaja na przeklety statek, by odbic porwana corke gubernatora."
+86,Indiana Jones Poszukiwacze Zaginionej Arki,1981,Przygodowy|Akcja|Fantasy,Archeolog sciga sie z nazistami o starozytna relikwie i przechodzi przez pulapki zapomnianych swiatyn.
+87,Jurassic Park,1993,Przygodowy|Sci-Fi|Thriller,"Naukowcy zwiedzaja park z odtworzonymi dinozaurami, az awaria zasilania wypuszcza drapiezniki."
+88,Powrot Do Przyszlosci,1985,Sci-Fi|Komedia|Przygodowy,Nastolatek cofa sie w czasie samochodem wynalazcy i musi doprowadzic do spotkania wlasnych rodzicow.
+89,E.T.,1982,Sci-Fi|Przygodowy|Dramat,"Dzieci ukrywaja zagubionego przybysza i pomagaja mu wyslac wiadomosc do domu, zanim go znajda."
+90,Avatar,2009,Sci-Fi|Przygodowy|Akcja,Zolnierz w ciele obcego gatunku poznaje kulture lesnej planety i staje po jej stronie przeciw korporacji.
+91,Top Gun Maverick,2022,Akcja|Dramat|Przygodowy,"Doswiadczony pilot szkoli mlodych lotnikow do misji, ktora wydaje sie niemozliwa do wykonania."
+92,Drive,2011,Kryminal|Thriller|Dramat,Kierowca kaskader dorabia jako szofer rabunkow i wplata sie w wojne gangow o skradzione pieniadze.
+93,Nightcrawler,2014,Thriller|Kryminal|Dramat,Drobny zlodziej kreci nocne materialy z wypadkow i zaczyna rezyserowac zdarzenia dla lepszych ujec.
+94,Sicario,2015,Thriller|Akcja|Kryminal,"Agentka FBI trafia do operacji na granicy i odkrywa, ze zasady wojny z kartelem pisze ktos inny."
+95,Nie Czas Umierac,2021,Akcja|Thriller|Dramat,"Emerytowany agent wraca do sluzby, by zatrzymac bron biologiczna i ochronic bliska sobie osobe."
+96,Oppenheimer,2023,Dramat|Biograficzny|Wojenny,Fizyk prowadzi projekt budowy bomby i po wojnie rozlicza sie z konsekwencjami wlasnego wynalazku.
+97,Diuna Czesc Druga,2024,Sci-Fi|Przygodowy|Dramat,"Ksiaze dolacza do plemion pustyni i prowadzi je do wojny, mierzac sie z ciezarem proroctwa."
+98,Everything Everywhere All At Once,2022,Sci-Fi|Komedia|Dramat,"Wlascicielka pralni skacze miedzy wszechswiatami, by uratowac corke i wlasna rodzine od rozpadu."
+99,Parasite,2019,Dramat|Thriller|Kryminal,"Uboga rodzina podstepem zatrudnia sie u bogaczy i odkrywa, ze w domu kryje sie jeszcze jedna tajemnica."
+100,Joker,2019,Dramat|Kryminal|Thriller,Niedoszly komik odrzucony przez miasto zamienia sie w symbol buntu i przemocy.
