@@ -70,7 +70,7 @@ flowchart TD
 | `db.py` | SQLite: feedback, test A/B, nowi użytkownicy |
 | `data/` | `movies.csv`, `ratings.csv` |
 | `scripts/gen_ratings.py` | generator ocen z ukrytych profili gustu |
-| `static/`, `templates/` | frontend |
+| `static/`, `templates/` | frontend (Chart.js wgrany lokalnie, bez CDN) |
 | `tests/` | testy pytest (60 testów) |
 | `Dockerfile`, `docker-compose.yml` | konteneryzacja |
 
@@ -122,6 +122,9 @@ Aplikacja ma cztery zakładki:
 3. **Test A/B** — wariant A (hybryda) kontra wariant B (sam CF), przypisanie na stałe po userId,
    przyciski „lubię / nie lubię” i podsumowanie klikalności per wariant.
 4. **Metryki i ablacja** — wyniki ewaluacji offline, tabela ablacji i wykresy Chart.js.
+
+Biblioteka Chart.js leży w `static/chart.umd.min.js`, więc całość działa bez dostępu do internetu
+(przydatne na obronie). Te same wykresy powstają też jako pliki PNG w `reports/`.
 
 ### Endpointy API
 
